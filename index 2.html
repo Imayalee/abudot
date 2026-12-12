@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#2b1a4a">
+  <title>אבודות בתרגום</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script>
+    // תופס שגיאות בקובץ ההגדרות (למשל אם הודבקו בטעות שורות import)
+    window.__cfgError = null;
+    window.addEventListener('error', function (e) {
+      if (e && e.filename && e.filename.indexOf('firebase-config.js') !== -1) window.__cfgError = e.message;
+    });
+  </script>
+</head>
+<body>
+  <div id="banner" class="banner hidden"></div>
+  <main id="app" class="app"></main>
+  <div id="toast" class="toast hidden"></div>
+  <div id="floats" class="floats"></div>
+
+  <script src="sentences.js"></script>
+  <script src="firebase-config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
